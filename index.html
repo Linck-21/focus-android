@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="FOCUS is an Android app that helps you stay focused, manage your tasks, and spend less time distracted by your phone.">
-  <title>FOCUS — Less distraction. More focus.</title>
+  <meta name="description" data-i18n="metaDescription" content="FOCUS is an Android app that helps you stay focused, manage your tasks, and spend less time distracted by your phone.">
+  <title data-i18n="pageTitle">FOCUS — Less distraction. More focus.</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -13,69 +13,74 @@
   <header class="nav" id="top">
     <a class="nav__brand" href="#top">FOCUS</a>
     <nav class="nav__links" aria-label="Primary">
-      <a href="#features">Features</a>
-      <a href="#screenshots">Screenshots</a>
-      <a href="#about">About</a>
+      <a href="#features" data-i18n="navFeatures">Features</a>
+      <a href="#screenshots" data-i18n="navScreenshots">Screenshots</a>
+      <a href="#about" data-i18n="navAbout">About</a>
     </nav>
+    <div class="lang-switcher" role="group" aria-label="Language">
+      <button type="button" class="lang-btn" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+      <button type="button" class="lang-btn" data-lang="zh" aria-pressed="false">中文</button>
+    </div>
   </header>
 
   <main>
 
     <!-- ===== Hero ===== -->
     <section class="hero">
-      <p class="hero__eyebrow">Android application</p>
-      <h1 class="hero__title">Less distraction.<br>More focus.</h1>
-      <p class="hero__subtitle">FOCUS is an Android app designed to help you stay focused, manage your tasks, and spend less time distracted by your phone.</p>
-      <a class="btn btn--primary" href="#features">Explore FOCUS</a>
+      <p class="hero__eyebrow" data-i18n="eyebrow">Android application</p>
+      <h1 class="hero__title"><span data-i18n="heroTitle1">Less distraction.</span><br><span data-i18n="heroTitle2">More focus.</span></h1>
+      <p class="hero__subtitle" data-i18n="heroSubtitle">FOCUS is an Android app designed to help you stay focused, manage your tasks, and spend less time distracted by your phone.</p>
+      <a class="btn btn--primary" href="#features" data-i18n="exploreBtn">Explore FOCUS</a>
     </section>
 
     <!-- ===== Main screenshot ===== -->
     <section class="hero-visual" aria-label="Main screenshot">
       <figure class="hero-visual__figure">
-        <img src="IMG_6095.JPG" alt="FOCUS app main screen" loading="eager">
+        <img src="IMG_6095.JPG" alt="FOCUS app main screen" loading="eager" data-i18n="altMain">
       </figure>
-      <p class="hero-visual__caption">FOCUS main screen</p>
+      <p class="hero-visual__caption" data-i18n="mainCaption">FOCUS main screen</p>
     </section>
 
     <!-- ===== Features ===== -->
     <section class="features" id="features">
-      <h2 class="section-title">Features</h2>
-      <p class="section-subtitle">Everything you need to design focus sessions and keep your tasks in view.</p>
+      <h2 class="section-title" data-i18n="featuresTitle">Features</h2>
+      <p class="section-subtitle" data-i18n="featuresSub">Everything you need to design focus sessions and keep your tasks in view.</p>
       <div class="features__grid">
 
         <article class="card">
-          <h3 class="card__title">Focus sessions</h3>
-          <p class="card__text">Choose which apps to block during your focus time.</p>
+          <h3 class="card__title" data-i18n="card1Title">Focus sessions</h3>
+          <p class="card__text" data-i18n="card1Text">Choose which apps to block during your focus time.</p>
         </article>
 
         <article class="card">
-          <h3 class="card__title">App blocking</h3>
-          <p class="card__text">Restrict distracting apps during your focus sessions.</p>
+          <h3 class="card__title" data-i18n="card2Title">App blocking</h3>
+          <p class="card__text" data-i18n="card2Text">Restrict distracting apps during your focus sessions.</p>
         </article>
 
         <article class="card">
-          <h3 class="card__title">Focus and break timer</h3>
-          <p class="card__text">Balance concentration with regular breaks.</p>
+          <h3 class="card__title" data-i18n="card3Title">Focus and break timer</h3>
+          <p class="card__text" data-i18n="card3Text">Balance concentration with regular breaks.</p>
         </article>
 
         <article class="card">
-          <h3 class="card__title">Task manager</h3>
-          <p class="card__text">Keep your important tasks close.</p>
+          <h3 class="card__title" data-i18n="card4Title">Task manager</h3>
+          <p class="card__text" data-i18n="card4Text">Keep your important tasks close.</p>
         </article>
 
         <article class="card">
-          <h3 class="card__title">Session history</h3>
-          <p class="card__text">Track your completed focus sessions.</p>
+          <h3 class="card__title" data-i18n="card5Title">Session history</h3>
+          <p class="card__text" data-i18n="card5Text">Track your completed focus sessions.</p>
         </article>
 
         <article class="card">
-          <h3 class="card__title">Dark and light themes</h3>
-          <p class="card__text">Choose the look you prefer.</p>
+          <h3 class="card__title" data-i18n="card6Title">Dark and light themes</h3>
+          <p class="card__text" data-i18n="card6Text">Choose the look you prefer.</p>
         </article>
 
         <article class="card">
-          <h3 class="card__title">Multilingual interface</h3>
-          <p class="card__text">English, Russian, and Simplified Chinese.</p>
+          <h3 class="card__title" data-i18n="card7Title">Multilingual interface</h3>
+          <p class="card__text" data-i18n="card7Text">English, Russian, and Simplified Chinese.</p>
         </article>
 
       </div>
@@ -83,44 +88,44 @@
 
     <!-- ===== Screenshots ===== -->
     <section class="screenshots" id="screenshots">
-      <h2 class="section-title">Screenshots</h2>
-      <p class="section-subtitle">A look at the FOCUS app in action.</p>
+      <h2 class="section-title" data-i18n="screenshotsTitle">Screenshots</h2>
+      <p class="section-subtitle" data-i18n="screenshotsSub">A look at the FOCUS app in action.</p>
       <div class="screenshots__grid">
         <figure class="shot">
-          <img src="IMG_6095.JPG" alt="FOCUS screenshot 1">
-          <figcaption>FOCUS screenshot 1</figcaption>
+          <img src="IMG_6095.JPG" alt="FOCUS screenshot 1" data-i18n="altShot1">
+          <figcaption data-i18n="shotCaption1">FOCUS screenshot 1</figcaption>
         </figure>
         <figure class="shot">
-          <img src="IMG_6091.JPG" alt="FOCUS screenshot 2">
-          <figcaption>FOCUS screenshot 2</figcaption>
+          <img src="IMG_6091.JPG" alt="FOCUS screenshot 2" data-i18n="altShot2">
+          <figcaption data-i18n="shotCaption2">FOCUS screenshot 2</figcaption>
         </figure>
         <figure class="shot">
-          <img src="IMG_6093.JPG" alt="FOCUS screenshot 3">
-          <figcaption>FOCUS screenshot 3</figcaption>
+          <img src="IMG_6093.JPG" alt="FOCUS screenshot 3" data-i18n="altShot3">
+          <figcaption data-i18n="shotCaption3">FOCUS screenshot 3</figcaption>
         </figure>
         <figure class="shot">
-          <img src="IMG_6096.JPG" alt="FOCUS screenshot 4">
-          <figcaption>FOCUS screenshot 4</figcaption>
+          <img src="IMG_6096.JPG" alt="FOCUS screenshot 4" data-i18n="altShot4">
+          <figcaption data-i18n="shotCaption4">FOCUS screenshot 4</figcaption>
         </figure>
         <figure class="shot">
-          <img src="IMG_6092.JPG" alt="FOCUS screenshot 5">
-          <figcaption>FOCUS screenshot 5</figcaption>
+          <img src="IMG_6092.JPG" alt="FOCUS screenshot 5" data-i18n="altShot5">
+          <figcaption data-i18n="shotCaption5">FOCUS screenshot 5</figcaption>
         </figure>
         <figure class="shot">
-          <img src="IMG_6097.JPG" alt="FOCUS screenshot 6">
-          <figcaption>FOCUS screenshot 6</figcaption>
+          <img src="IMG_6097.JPG" alt="FOCUS screenshot 6" data-i18n="altShot6">
+          <figcaption data-i18n="shotCaption6">FOCUS screenshot 6</figcaption>
         </figure>
       </div>
     </section>
 
     <!-- ===== About ===== -->
     <section class="about" id="about">
-      <h2 class="section-title">About</h2>
-      <p class="section-subtitle">FOCUS helps you create space for what matters, one session at a time.</p>
+      <h2 class="section-title" data-i18n="aboutTitle">About</h2>
+      <p class="section-subtitle" data-i18n="aboutSub">FOCUS helps you create space for what matters, one session at a time.</p>
       <div class="about__content">
-        <p>FOCUS is an independent project created with the help of AI-powered development tools.</p>
-        <p class="about__platform">Platform: Android</p>
-        <p class="about__availability">Public release information and download links are coming soon.</p>
+        <p data-i18n="aboutIndependence">FOCUS is an independent project created with the help of AI-powered development tools.</p>
+        <p class="about__platform" data-i18n="platform">Platform: Android</p>
+        <p class="about__availability" data-i18n="availability">Public release information and download links are coming soon.</p>
       </div>
     </section>
 
@@ -128,10 +133,11 @@
 
   <!-- ===== Footer ===== -->
   <footer class="footer">
-    <p>Less distraction. More focus.</p>
-    <p class="footer__note">FOCUS is an Android application.</p>
+    <p data-i18n="footerTagline">Less distraction. More focus.</p>
+    <p class="footer__note" data-i18n="footerNote">FOCUS is an Android application.</p>
   </footer>
 
+  <script src="i18n.js"></script>
   <script>
     // Gentle reveal on scroll (no external services).
     (function () {
